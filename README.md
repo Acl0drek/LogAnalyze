@@ -351,7 +351,7 @@ cp ~/.bash_history /tmp/history.txt
 ## 📮 联系方式
 
 - **作者**：0x2A
-- **博客**：Acl0(https://www.freebuf.com/author/Acl0?type=article)
+- **博客**：Acl0drek(https://www.freebuf.com/author/Acl0?type=article)
 
 ------
 
