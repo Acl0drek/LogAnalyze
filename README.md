@@ -350,7 +350,7 @@ cp ~/.bash_history /tmp/history.txt
 
 ## 📮 联系方式
 
-- **作者**：0x2A
+- **作者**：Acl0drek
 - **博客**：Acl0drek(https://www.freebuf.com/author/Acl0?type=article)
 
 ------
@@ -359,6 +359,6 @@ cp ~/.bash_history /tmp/history.txt
 
 **⚡ 让日志分析更简单，让威胁无所遁形 ⚡**
 
-Made with ❤️ by 0x2A Security Team
+Made with ❤️ by Acl0drek
 
 </div>
